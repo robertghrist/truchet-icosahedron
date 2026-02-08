@@ -1,5 +1,7 @@
 # Truchet Icosahedron
 
+### ▶ [Play it here](https://robertghrist.github.io/truchet-icosahedron/)
+
 An interactive 3D Truchet tiling on an icosahedron, built with React and Three.js.
 
 Drag to rotate. Click any edge to toggle its color and flip the two incident Truchet tiles.
